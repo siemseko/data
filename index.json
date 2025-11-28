@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "category": "news",
+  "country": "kh",
+  "updated": "2025-11-29T00:00:00Z",
+  "articles": [
+    {
+      "id": 1,
+      "title": "កម្ពុជាបង្កើនកិច្ចសហប្រតិបត្តិការអេកូណូមីជាមួយប្រទេសតំបន់",
+      "description": "រដ្ឋាភិបាលកម្ពុជា បានប្រកាសលើគម្រោងថ្មីសម្រាប់ជំរុញវិនិយោគ និងពាណិជ្ជកម្មជាមួយប្រទេសនៅអាស៊ីអាគ្នេយ៍។",
+      "source": "HotTalk KH",
+      "published_at": "2025-11-29T02:30:00Z",
+      "image": "https://example.com/news1.jpg",
+      "url": "https://example.com/article1"
+    },
+    {
+      "id": 2,
+      "title": "អ៊ុយក្រែនបន្តពិភាក្សាផែនការសន្តិភាពថ្មី",
+      "description": "ប្រទេសអ៊ុយក្រែន បន្តការពិភាក្សាជាមួយភាគីអន្តរជាតិដើម្បីរកដំណោះស្រាយលើសង្គ្រាម។",
+      "source": "HotTalk KH",
+      "published_at": "2025-11-29T03:10:00Z",
+      "image": "https://example.com/news2.jpg",
+      "url": "https://example.com/article2"
+    }
+  ]
+}
